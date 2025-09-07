@@ -1,23 +1,76 @@
-# samuel-barros-portifolio
+# Samuel Barros - Portfolio
 
-This template should help get you started developing with Vue 3 in Vite.
+Portfólio profissional desenvolvido com Vue 3 e Vite, apresentando meus projetos e habilidades como desenvolvedor.
 
-## Recommended IDE Setup
+## 🚀 Tecnologias
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+- Vue 3
+- Vite
+- Vue Router
+- Tailwind CSS (se aplicável)
 
-## Customize configuration
+## 🛠️ Configuração do Projeto
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Pré-requisitos
 
-## Project Setup
+- Node.js (versão 16 ou superior)
+- npm ou yarn
 
-```sh
-npm install
+### Instalação
+
+1. Clone o repositório:
+   ```sh
+   git clone [seu-repositorio].git
+   cd samuel-barros-portifolio
+   ```
+
+2. Instale as dependências:
+   ```sh
+   npm install
+   # ou
+   yarn
+   ```
+
+## 🚦 Comandos Úteis
+
+### Desenvolvimento
+
+```bash
+# Iniciar servidor de desenvolvimento
+npm run dev
 ```
 
-### Compile and Hot-Reload for Development
+### Produção
 
+```bash
+# Build para produção
+npm run build
+
+# Visualizar o build de produção localmente
+npm run preview
+```
+
+## 📦 Deploy
+
+O projeto está configurado para ser implantado em qualquer serviço de hospedagem estática como:
+- Vercel
+- Netlify
+- GitHub Pages
+- Firebase Hosting
+
+### Variáveis de Ambiente
+
+Certifique-se de configurar as seguintes variáveis de ambiente em produção:
+- `VITE_API_URL` (se aplicável)
+- `VITE_CONTACT_FORM_ENDPOINT` (se aplicável)
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+---
+
+Desenvolvido por Samuel Barros
 ```sh
 npm run dev
 ```

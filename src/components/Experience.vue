@@ -17,7 +17,7 @@ const jobs = [
     company: "Estudos e Cursos",
     title: "Estudante de Desenvolvimento Web",
     range: "2021 - 2022",
-    url: "#",
+    url: "https://www.dio.me/users/samuelsongsytlbry",
     responsibilities: [
       "Estudos básicos em JavaScript moderno (ES6+), HTML5 e CSS3",
       "Estudo de frameworks front-end como React, Vue.js e suas ecossistemas",
