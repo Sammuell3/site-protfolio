@@ -12,15 +12,15 @@
     <div class="grid grid-cols-1 md:grid-cols-5 gap-12">
       <div class="md:col-span-3 text-gray-400">
         <p class="mb-4">
-          Olá! Eu sou Samuel Barros, um desenvolvedor de software full stack,
-          que gosta de construir coisas que vivem na internet. Desenvolvo sites
+          Olá! Eu sou Samuel Barros, um desenvolvedor full stack. Desenvolvo sites
           e aplicativos web excepcionais que fornecem interfaces de usuário
           intuitivas e perfeitas com backends eficientes e modernos.
         </p>
         <p class="mb-4">
-          Atualmente, sou dono da
+          Atualmente, estou focado em construir produtos acessíveis, centrados
+          no usuário, no
           <a href="#" class="text-emerald-400 hover:underline relative hover:text-emerald-300 transition-colors duration-200">
-            [Nome da Empresa]
+            TechSystem
           </a>, onde trabalho em uma variedade interessante e significativa de
           projetos todos os dias.
         </p>
@@ -74,7 +74,7 @@
           <!-- Container da imagem -->
           <div class="relative w-full h-full overflow-hidden rounded-md bg-gray-600 z-0">
             <img
-              src="https://primefaces.org/cdn/primevue/images/galleria/galleria11.jpg"
+              src="../assets/sam.jpg"
               alt="Samuel Barros"
               class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
             />

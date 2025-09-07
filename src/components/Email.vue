@@ -1,15 +1,16 @@
 <script setup>
+const email = 'sammuell3@proton.me';
 </script>
+
 <template>
-        <div class="hidden md:flex fixed bottom-0 right-10 w-10 flex-col items-center z-10">
-      <div class="flex flex-col items-center space-y-6">
-        <a 
-          href="mailto:jon.galt@example.com"
-          class="writing-mode-vertical-rl font-mono text-sm tracking-widest text-slate hover:text-green transform hover:-translate-y-1 transition-all duration-300"
-        >
-          jon.galt@example.com
-        </a>
-      </div>
-      <div class="h-24 w-px bg-slate mt-6"></div>
-    </div>
+  <div class="hidden md:flex fixed bottom-0 right-10 flex-col items-center z-10">
+    <a 
+      href="mailto:sammuell3@proton.me"
+      class="font-mono text-lg tracking-wider text-slate hover:text-green transition-all duration-300 transform hover:-translate-y-1"
+      style="writing-mode: vertical-rl; text-orientation: mixed;"
+    >
+      {{ email }}
+    </a>
+    <div class="h-24 w-px bg-slate mt-6"></div>
+  </div>
 </template>

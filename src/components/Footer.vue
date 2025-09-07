@@ -5,7 +5,7 @@
     <footer class="pb-8 text-center">
       <div class="font-mono text-xs text-slate">
         <p>
-          Design inspired by{' '}
+          Design inspired by
           <a
             href="https://brittanychiang.com/"
             target="_blank"
@@ -16,7 +16,7 @@
           </a>
         </p>
         <p>
-          Built by Jon Galt
+          Built by Samuel Barros
         </p>
       </div>
     </footer>
